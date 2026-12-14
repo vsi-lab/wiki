@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lambda Cloud — VSI Lab</title>
+  <link rel="canonical" href="https://vsi-lab.github.io/wiki/instructions/">
+  <link rel="stylesheet" href="../css/style.css?v=20261214015150">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <span class="brand">Vision Systems and Intelligence Lab</span>
+  <nav aria-label="Wiki">
+    <a href="..?v=20261214015150">Lab wiki</a>
+    <a href="../resources/?v=20261214015150">Lab server</a>
+    <a href="./?v=20261214015150" aria-current="page">Lambda Cloud</a>
+    <a href="../research/?v=20261214015150">Research policies</a>
+    <button id="find" hidden>Search</button>
+  </nav>
+</header>
+<main id="main">
+
+  
+  <div class="intro"><h1 id="lambda-cloud">Lambda Cloud</h1>
+<p>GPU instances for experiments that require cloud compute.</p>
+</div>
+  
+    
+    <section><h2 id="before-launch">Before launch</h2><div>
+<p>Sign in to the <a href="https://cloud.lambdalabs.com/login">Lambda console</a>. Select an SSH key or register a new one. Keep the private key on your own machine.</p>
+</div></section>
+  
+    
+    <section><h2 id="launch-an-instance">Launch an instance</h2><div>
+<p>Choose a GPU and region. To reuse a persistent filesystem, select the region where it was created and attach it at launch. Wait for the instance to reach the running state.</p>
+</div></section>
+  
+    
+    <section><h2 id="connect-with-ssh">Connect with SSH</h2><div>
+<p>On macOS or Linux, restrict the private key to your account. Replace the example path and address with your key file and the connection details shown in the console.</p>
+<pre><code class="language-sh">chmod 600 /path/to/key.pem
+ssh -i /path/to/key.pem ubuntu@instance-address
+</code></pre>
+<p>Confirm the working directory and storage mount before starting a long run.</p>
+</div></section>
+  
+    
+    <section><h2 id="save-and-terminate">Save and terminate</h2><div>
+<p>Copy checkpoints, logs and configuration files to persistent storage. Verify that the files are readable there before terminating the instance in the console.</p>
+<p>Closing an SSH session leaves the instance running. Check the console for active instances and any retained storage.</p>
+<p><a href="https://docs.lambda.com/public-cloud/on-demand/">Lambda on-demand documentation</a></p></div></section>
+  
+
+</main>
+<footer>
+  <a href="https://vsilab.github.io/">Vision Systems and Intelligence Lab</a> · University of Arizona
+  <br><a href="https://github.com/vsi-lab/">GitHub</a> · <a href="mailto:eungjoolee@arizona.edu">Contact</a>
+</footer>
+<dialog aria-label="Search the wiki">
+  <form method="dialog"><input type="search" aria-label="Search the wiki" placeholder="Search the wiki" autofocus><button>Close</button></form>
+  <div id="matches" aria-live="polite"></div>
+</dialog>
+<script src="../search-wiki.js?v=20261214015150" defer></script>
+</body>
+</html>

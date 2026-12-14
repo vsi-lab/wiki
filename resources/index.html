@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab server — VSI Lab</title>
+  <link rel="canonical" href="https://vsi-lab.github.io/wiki/resources/">
+  <link rel="stylesheet" href="../css/style.css?v=20261214015150">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <span class="brand">Vision Systems and Intelligence Lab</span>
+  <nav aria-label="Wiki">
+    <a href="..?v=20261214015150">Lab wiki</a>
+    <a href="./?v=20261214015150" aria-current="page">Lab server</a>
+    <a href="../instructions/?v=20261214015150">Lambda Cloud</a>
+    <a href="../research/?v=20261214015150">Research policies</a>
+    <button id="find" hidden>Search</button>
+  </nav>
+</header>
+<main id="main">
+
+  
+  <div class="intro"><h1 id="lab-server">Lab Server</h1>
+<p>Remote access and Python setup for the lab’s shared computing environment.</p>
+</div>
+  
+    
+    <section><h2 id="request-access">Request access</h2><div>
+<p>Contact <a href="mailto:eungjoolee@arizona.edu">Eungjoo Lee</a> for access. You will need your account name, the server address and your assigned working directory.</p>
+</div></section>
+  
+    
+    <section><h2 id="connect-to-the-vpn">Connect to the VPN</h2><div>
+<p>Open Cisco Secure Client, select the Engineering VPN (<code>vpn.arizona.edu/Engineering</code>) and sign in with your university credentials.</p>
+</div></section>
+  
+    
+    <section><h2 id="verify-ssh-access">Verify SSH access</h2><div>
+<p>Replace <code>username</code> and <code>server-address</code> with the details you received. Run the first command locally and the second on the server.</p>
+<pre><code class="language-sh">ssh username@server-address
+ls -ld /data/username
+</code></pre>
+<p>If your assigned directory is missing, contact <a href="mailto:support@engr.arizona.edu">Engineering IT</a>.</p>
+</div></section>
+  
+    
+    <section><h2 id="open-a-workspace">Open a workspace</h2><div>
+<p>Install the Remote – SSH extension in VS Code. Choose <strong>Remote-SSH: Connect to Host</strong> from the command palette and enter <code>username@server-address</code>.</p>
+<p>In the remote window, open your project folder. For a new checkout, choose <strong>Git: Clone</strong>, paste the repository URL from GitHub and select your working directory on the server.</p>
+</div></section>
+  
+    
+    <section><h2 id="python-environment">Python environment</h2><div>
+<p>Follow the project’s environment instructions when available. For a standard virtual environment, run these commands in the project directory on the server.</p>
+<pre><code class="language-sh">python3 -m venv .venv
+source .venv/bin/activate
+</code></pre>
+<p>In VS Code, choose <strong>Python: Select Interpreter</strong> and select <code>.venv/bin/python</code>. Add <code>.venv/</code> to the project’s <code>.gitignore</code> if it is missing.</p></div></section>
+  
+
+</main>
+<footer>
+  <a href="https://vsilab.github.io/">Vision Systems and Intelligence Lab</a> · University of Arizona
+  <br><a href="https://github.com/vsi-lab/">GitHub</a> · <a href="mailto:eungjoolee@arizona.edu">Contact</a>
+</footer>
+<dialog aria-label="Search the wiki">
+  <form method="dialog"><input type="search" aria-label="Search the wiki" placeholder="Search the wiki" autofocus><button>Close</button></form>
+  <div id="matches" aria-live="polite"></div>
+</dialog>
+<script src="../search-wiki.js?v=20261214015150" defer></script>
+</body>
+</html>

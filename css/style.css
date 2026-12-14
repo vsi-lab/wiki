@@ -1,0 +1,51 @@
+@font-face{font-family:"EB Garamond";src:url(https://vsilab.github.io/assets/fonts/eb-garamond-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(https://vsilab.github.io/assets/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+* { box-sizing:border-box }
+:root { --ink:#1b1a17; --muted:#4e4a43; --rule:#e1e0dc; --paper:#fcfcfa }
+body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.55 "EB Garamond",Georgia,serif }
+a { color:inherit; text-decoration:underline; text-decoration-color:#bcb9b1; text-underline-offset:.22em }
+a:hover { text-decoration-color:currentColor }
+.skip { position:absolute; top:-6em; padding:1em; background:white }
+.skip:focus { top:0 }
+header { text-align:center; background:#111; color:#f3f1ec }
+.brand { display:block; padding:36px 12px 28px; text-transform:uppercase; letter-spacing:.22em; text-decoration:none }
+nav { display:flex; flex-wrap:wrap; justify-content:center; gap:0 clamp(18px,4vw,55px); width:92%; margin:auto; border-top:1px solid #262626 }
+button { background:none; color:inherit; border:0; cursor:pointer }
+nav a,button { font:500 12.5px/1.5 Inter,Arial,sans-serif; letter-spacing:.23em; text-transform:uppercase; padding:14px 0 15px; text-decoration:none; border-bottom:2px solid transparent }
+nav a,nav button { color:#c2c0bd }
+nav :is(a,button):hover, nav [aria-current] { color:#f3f1ec; border-color:currentColor }
+main,footer { margin:auto; width:min(83.4%,1200px) }
+.intro { text-align:center; padding:78px 0 30px; color:var(--muted) }
+h1,h2 { font-weight:400; line-height:1.2; color:var(--ink); scroll-margin-top:24px }
+h1 { font-size:36px; margin:0 0 16px; letter-spacing:-.005em }
+h2 { font-size:23px; margin:0 }
+section { display:grid; grid-template-columns:22.5% minmax(0,1fr); padding:20px 0 24px; border-top:1px solid var(--rule) }
+section h2 { padding-right:18px }
+section div { min-width:0; max-width:78ch; overflow-wrap:anywhere }
+p { margin:0 0 .65em }
+p:last-child { margin-bottom:0 }
+code { font: .79em/1.65 ui-monospace,monospace }
+pre { background:#f1f0ed; padding:12px 18px; overflow:auto }
+footer { border-top:1px solid var(--rule); padding:32px 0 45px; text-align:center; font-size:16px; color:var(--muted) }
+dialog { width:min(90%,560px); background:var(--paper); border:1px solid var(--rule); padding:24px; color:inherit }
+dialog::backdrop { background:#1118 }
+form { display:flex; gap:16px }
+input { padding:8px; min-width:0; flex:1; font:inherit }
+#matches { margin-top:16px; max-height:45vh; overflow:auto }
+#matches a { display:block; padding:6px 0 }
+@media(max-width:760px){
+  .brand { font-size:clamp(12px,3.4vw,17px); letter-spacing:.12em; padding:24px 6px }
+  nav { column-gap:18px; padding:6px 0 }
+  nav a,nav button { font-size:11px; letter-spacing:.1em; padding:8px 0 }
+  main,footer { width:88% }
+  .intro { padding:42px 0 26px }
+  section { grid-template-columns:minmax(0,1fr); gap:10px; padding:19px 0 }
+  h1 { font-size:32px }
+}
+@media(max-width:540px){
+  nav { display:grid; grid-template-columns:repeat(6,1fr); column-gap:0 }
+  nav > * { grid-column:span 2; justify-self:center; font-size:10px }
+  nav a:nth-child(4),nav button { grid-column:span 3 }
+  nav a:nth-child(4) { justify-self:end; margin-right:10px }
+  nav button { justify-self:start; margin-left:16px }
+}
