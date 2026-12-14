@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title if page else 'Page not found' }} — VSI Lab</title>
+  {% if page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+  <link rel="stylesheet" href="{{ 'css/style.css' | url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="https://vsilab.github.io/">Vision Systems and Intelligence Lab</a>
+  <nav aria-label="Wiki">
+    {% for item in nav %}<a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}<button id="find" hidden>Search</button>
+  </nav>
+</header>
+<main id="main">
+{% block content %}
+  {% set parts = page.content.split('<h2') %}
+  <div class="intro">{{ parts[0] }}</div>
+  {% for part in parts[1:] %}
+    {% set row = part.split('</h2>', 1) %}
+    <section><h2{{ row[0] }}</h2><div>{{ row[1] }}</div></section>
+  {% endfor %}
+{% endblock %}
+</main>
+<footer>
+  <a href="https://vsilab.github.io/">Vision Systems and Intelligence Lab</a> · University of Arizona
+  <br><a href="https://github.com/vsi-lab/">GitHub</a> · <a href="mailto:eungjoolee@arizona.edu">Contact</a>
+</footer>
+<dialog aria-label="Search the wiki">
+  <form method="dialog"><input type="search" aria-label="Search the wiki" placeholder="Search the wiki" autofocus><button>Close</button></form>
+  <div id="matches" aria-live="polite"></div>
+</dialog>
+<script src="{{ 'search-wiki.js' | url }}" defer></script>
+</body>
+</html>

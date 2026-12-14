@@ -1,46 +1,27 @@
+# Lab Wiki
 
-# Welcome to the UArizona Vision Systems and Intelligence (VSI)  Github!
+Computing and research resources for members of the Vision Systems and Intelligence Lab.
 
-Our laboratory focuses on research in computer vision, medical image analysis, and deep learning.
-![UA DataLab](assets/vsilab_index.png)
-***
-## Notes and code repositories
-These materials are provided by UArizona Datalab.
+## Lab resources {#uarizona-vsi-lab-github}
 
-* [Deep Learning](https://github.com/ua-datalab/DLWorkshops/wiki)
-* [Graph Machine Learning](https://github.com/ua-datalab/GraphML)
-* [Introduction to Data Science](https://github.com/ua-datalab/Workshops/wiki)
-* [Large Language Models](https://github.com/ua-datalab/LLM-Models/wiki)
-* [Natural Language & Speech Technology](https://github.com/ua-datalab/NLP-Speech/wiki)
-* [Neural Networks](https://github.com/ua-datalab/NeuralNetworks/wiki)
-* [NextGen Geospatial Data Science](https://github.com/ua-datalab/Geospatial_Workshops/wiki)
-* [Prompt Engineering & AI Application Deployment - GPT 101](https://ua-data7.github.io/introllms/)
+[GitHub](https://github.com/vsi-lab/) · [Research](https://vsilab.github.io/research.html) · [Lab website](https://vsilab.github.io/)
 
-***
+## Computing
 
-## Project Lists
-* [ Projects](https://sites.google.com/view/eungjoolee/projects)
+[Lab server](resources.md) — Connect through the university VPN, open a remote workspace and set up Python.
 
+[Lambda Cloud](instructions.md) — Launch a GPU instance, connect over SSH and save results before shutdown.
 
-***
+## Research policies
 
-## UArizona VSI Lab Github 
+[University of Arizona policies](research.md) on research conduct, conflicts of interest, workplace safety, intellectual property and export control.
 
-* [Github](https://github.com/vsi-lab/)
-<!-- * [Linkedin](https://www.linkedin.com/company/100483432/admin/feed/posts/) -->
-<!-- * [Twitter/X](https://twitter.com/UArizonaDataLab) -->
-<!-- * [Facebook Page](https://www.facebook.com/profile.php?id=61556132138807) -->
-<!-- * Workshop videorecordings [YouTube Channel](https://www.youtube.com/@UArizonaDataLab)
-* Questions / Contact Us: UA Data Science Slack (uadatascience.slack.com) `#datalab-chatter` -->
+## Training materials {#notes-and-code-repositories}
 
+Workshops and notebooks from the University of Arizona DataLab.
 
-<!-- Please visit the UArizona [**Data Science Institute Events Calendar**](https://www.datascience.arizona.edu/calendar) for more detailed information. -->
+[Introduction to Data Science](https://github.com/ua-datalab/Workshops/wiki) · [Neural Networks](https://github.com/ua-datalab/NeuralNetworks/wiki) · [Deep Learning](https://github.com/ua-datalab/DLWorkshops/wiki)
 
+[Graph Machine Learning](https://github.com/ua-datalab/GraphML) · [Geospatial Data Science](https://github.com/ua-datalab/Geospatial_Workshops/wiki)
 
-***
-
-
-
-<!-- |  | Sponsor organizations | |
-| :--: | :--: | :--: |
-| [![Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg){width="600"}](https://datascience.arizona.edu) | [![CyVerse](https://cyverse.org/sites/default/files/cyverse_logo_1_0.png){width="300"}](https://cyverse.org/) | [![Institute for Computation and Data-Enabled Insight](https://datainsight.arizona.edu/sites/default/files/institute-for-comp-data-enabled-insight_web_0.svg){width="600"}](https://datainsight.arizona.edu/) | -->
+[Natural Language and Speech](https://github.com/ua-datalab/NLP-Speech/wiki) · [Large Language Models](https://github.com/ua-datalab/LLM-Models/wiki) · [Prompt Engineering](https://ua-data7.github.io/introllms/)
