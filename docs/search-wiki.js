@@ -1,3 +1,4 @@
+const version = new URL(document.currentScript.src).search;
 const root = new URL('.', document.currentScript.src);
 const dialog = document.querySelector('dialog');
 const field = dialog.querySelector('input');
@@ -10,7 +11,7 @@ trigger.onclick = async () => {
   field.focus();
   if (entries) return;
   try {
-    const response = await fetch(new URL('search/search_index.json', root));
+    const response = await fetch(new URL('search/search_index.json' + version, root));
     entries = (await response.json()).docs;
     render();
   } catch {
@@ -26,7 +27,9 @@ function render() {
     const text = (entry.title + ' ' + entry.text).toLowerCase();
     if (!terms.every(term => text.includes(term))) continue;
     const link = document.createElement('a');
-    link.href = new URL(entry.location || '.', root);
+    const target = new URL(entry.location, root);
+    target.search = version;
+    link.href = target.href;
     link.textContent = entry.title;
     link.onclick = () => dialog.close();
     matches.append(link);
